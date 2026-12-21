@@ -108,7 +108,7 @@ In medical screening, a **False Negative** (missing an active infection) carries
 ### Installation
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/UroTrack.git
+   git clone https://github.com/1brahimSharif/UroTrack.git
    cd UroTrack
    ```
 
@@ -123,7 +123,7 @@ In medical screening, a **False Negative** (missing an active infection) carries
 4. **Run the pipeline:**
    Launch Jupyter and execute the cells sequentially:
    ```bash
-   jupyter notebook UroTrack_Pipeline.ipynb
+   jupyter notebook UroTrack_v4_Master.ipynb
    ```
 
 ---
@@ -132,7 +132,7 @@ In medical screening, a **False Negative** (missing an active infection) carries
 
 ```text
 UroTrack/
-├── UroTrack_Pipeline.ipynb     # Complete end-to-end ML, EDA, XAI, and Simulator notebook
+├── UroTrack_v4_Master.ipynb   # Latest end-to-end ML, EDA, XAI, and Simulator notebook
 ├── UTI.csv                     # Subjective symptom cohort dataset
 ├── urinalysis_tests.csv        # Objective microscopic & chemical urinalysis dataset
 ├── clinical_log.csv            # Auto-generated longitudinal patient risk log
