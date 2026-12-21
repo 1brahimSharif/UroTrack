@@ -155,10 +155,7 @@ UroTrack/
 Developed at the **Department of Computer Science and Engineering, Dayananda Sagar University, Bengaluru, India**:
 * **Ibrahim Sharif**
 * **Prajwal Sindagi**
-* **Arpita Paria**
-* **Nandini K**
-* **Mala B A**
-* **Mohammed Afshan**
+
 
 ---
 
